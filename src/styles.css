@@ -1,0 +1,327 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-cyan: var(--cyan);
+  --color-violet: var(--violet);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+  --radius: 0.75rem;
+  --background: oklch(0.975 0.008 255);
+  --foreground: oklch(0.2 0.04 264);
+  --surface: oklch(1 0 0);
+  --card: oklch(0.96 0.012 255);
+  --card-foreground: oklch(0.2 0.04 264);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.2 0.04 264);
+  --primary: oklch(0.59 0.21 260);
+  --primary-foreground: oklch(0.99 0 0);
+  --secondary: oklch(0.94 0.015 255);
+  --secondary-foreground: oklch(0.27 0.04 264);
+  --muted: oklch(0.94 0.015 255);
+  --muted-foreground: oklch(0.49 0.035 256);
+  --accent: oklch(0.93 0.025 255);
+  --accent-foreground: oklch(0.25 0.04 264);
+  --destructive: oklch(0.62 0.22 22);
+  --destructive-foreground: oklch(0.99 0 0);
+  --success: oklch(0.59 0.18 145);
+  --warning: oklch(0.65 0.17 70);
+  --cyan: oklch(0.75 0.14 215);
+  --violet: oklch(0.56 0.24 293);
+  --border: oklch(0.87 0.018 255);
+  --input: oklch(0.84 0.02 255);
+  --ring: oklch(0.59 0.21 260);
+  --sidebar: oklch(1 0 0);
+  --sidebar-foreground: oklch(0.2 0.04 264);
+  --sidebar-primary: oklch(0.59 0.21 260);
+  --sidebar-primary-foreground: oklch(0.99 0 0);
+  --sidebar-accent: oklch(0.94 0.015 255);
+  --sidebar-accent-foreground: oklch(0.25 0.04 264);
+  --sidebar-border: oklch(0.87 0.018 255);
+  --sidebar-ring: oklch(0.59 0.21 260);
+  --shadow-panel: 0 16px 50px -30px oklch(0.3 0.06 264 / 22%);
+}
+
+.dark {
+  color-scheme: dark;
+  --background: oklch(0.16 0.04 263);
+  --foreground: oklch(0.984 0.003 247.858);
+  --surface: oklch(0.22 0.045 264);
+  --card: oklch(0.27 0.055 264);
+  --card-foreground: oklch(0.984 0.003 247.858);
+  --popover: oklch(0.22 0.045 264);
+  --popover-foreground: oklch(0.984 0.003 247.858);
+  --primary: oklch(0.623 0.214 259.815);
+  --primary-foreground: oklch(0.984 0.003 247.858);
+  --secondary: oklch(0.3 0.05 264);
+  --secondary-foreground: oklch(0.984 0.003 247.858);
+  --muted: oklch(0.27 0.055 264);
+  --muted-foreground: oklch(0.704 0.04 256.788);
+  --accent: oklch(0.31 0.055 264);
+  --accent-foreground: oklch(0.984 0.003 247.858);
+  --destructive: oklch(0.65 0.24 20);
+  --destructive-foreground: oklch(0.984 0.003 247.858);
+  --success: oklch(0.723 0.219 142.495);
+  --warning: oklch(0.8 0.17 80);
+  --cyan: oklch(0.84 0.16 210);
+  --violet: oklch(0.68 0.2 292.717);
+  --border: oklch(0.36 0.04 264 / 62%);
+  --input: oklch(0.4 0.04 264 / 70%);
+  --ring: oklch(0.84 0.16 210);
+  --sidebar: oklch(0.22 0.045 264);
+  --sidebar-foreground: oklch(0.984 0.003 247.858);
+  --sidebar-primary: oklch(0.623 0.214 259.815);
+  --sidebar-primary-foreground: oklch(0.984 0.003 247.858);
+  --sidebar-accent: oklch(0.31 0.055 264);
+  --sidebar-accent-foreground: oklch(0.984 0.003 247.858);
+  --sidebar-border: oklch(0.36 0.04 264 / 62%);
+  --sidebar-ring: oklch(0.84 0.16 210);
+  --shadow-panel: 0 22px 60px -32px oklch(0 0 0 / 65%);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-width: 320px;
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: var(--color-primary);
+    color: var(--color-primary-foreground);
+  }
+}
+
+@utility font-display {
+  font-family: var(--font-display);
+}
+
+@utility shadow-panel {
+  box-shadow: var(--shadow-panel);
+}
+
+@utility text-gradient {
+  background: linear-gradient(
+    110deg,
+    var(--color-cyan),
+    var(--color-primary) 48%,
+    var(--color-violet)
+  );
+  background-clip: text;
+  color: transparent;
+}
+
+.nexus-glow {
+  background:
+    radial-gradient(circle at 18% 0%, var(--color-primary) 0%, transparent 42%),
+    radial-gradient(circle at 75% 10%, var(--color-violet) 0%, transparent 38%);
+  opacity: 0.09;
+  filter: blur(60px);
+}
+
+.chat-scroll {
+  scrollbar-color: var(--color-border) transparent;
+  scrollbar-width: thin;
+}
+
+.nexus-markdown > :first-child {
+  margin-top: 0;
+}
+
+.nexus-markdown > :last-child {
+  margin-bottom: 0;
+}
+
+.nexus-markdown p,
+.nexus-markdown ul,
+.nexus-markdown ol,
+.nexus-markdown blockquote,
+.nexus-markdown table,
+.nexus-markdown pre {
+  margin: 0.75rem 0;
+}
+
+.nexus-markdown h1,
+.nexus-markdown h2,
+.nexus-markdown h3,
+.nexus-markdown h4 {
+  margin: 1rem 0 0.5rem;
+  font-family: var(--font-display);
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.nexus-markdown h1 {
+  font-size: 1.125rem;
+}
+.nexus-markdown h2 {
+  font-size: 1.05rem;
+}
+.nexus-markdown h3,
+.nexus-markdown h4 {
+  font-size: 0.95rem;
+}
+
+.nexus-markdown strong {
+  color: var(--color-foreground);
+  font-weight: 650;
+}
+
+.nexus-markdown ul,
+.nexus-markdown ol {
+  padding-left: 1.25rem;
+}
+
+.nexus-markdown ul {
+  list-style: disc;
+}
+.nexus-markdown ol {
+  list-style: decimal;
+}
+.nexus-markdown li {
+  margin: 0.25rem 0;
+}
+
+.nexus-markdown a {
+  color: var(--color-cyan);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.nexus-markdown code {
+  border-radius: 0.3rem;
+  background: var(--color-secondary);
+  padding: 0.15rem 0.35rem;
+  font-size: 0.85em;
+}
+
+.nexus-markdown pre {
+  overflow-x: auto;
+  border-radius: 0.65rem;
+  background: var(--color-background);
+  padding: 0.85rem;
+}
+
+.nexus-markdown pre code {
+  background: transparent;
+  padding: 0;
+}
+
+.nexus-markdown blockquote {
+  border-left: 2px solid var(--color-primary);
+  padding-left: 0.85rem;
+  color: var(--color-muted-foreground);
+}
+
+.nexus-markdown table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+}
+
+.nexus-markdown th,
+.nexus-markdown td {
+  border: 1px solid var(--color-border);
+  padding: 0.4rem 0.6rem;
+  text-align: left;
+}
+
+.thinking-dots i {
+  display: block;
+  width: 0.3rem;
+  height: 0.3rem;
+  border-radius: 999px;
+  background: var(--color-primary);
+  animation: nexus-thinking 1.2s infinite ease-in-out;
+}
+
+.thinking-dots i:nth-child(2) {
+  animation-delay: 0.15s;
+}
+.thinking-dots i:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+@keyframes nexus-thinking {
+  0%,
+  60%,
+  100% {
+    opacity: 0.35;
+    transform: translateY(0);
+  }
+  30% {
+    opacity: 1;
+    transform: translateY(-3px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
